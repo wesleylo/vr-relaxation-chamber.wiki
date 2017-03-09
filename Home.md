@@ -16,7 +16,7 @@ Interact with various objects within the room, or venture outside. A user may te
 ￼
 Pick up the rake and use it to manipulate sand, or pick up and move rocks. Play with an interactable cat that will meow or roll on the floor if pet. When constraints for an achievement are satisfied, a notification will pop up.
 
-￼##Technologies and Hardware
+## ￼Technologies and Hardware
 We plan to use the Unity game engine to create our game and will code in C#. We chose Unity for its free licensing which allows us to maintain ownership of the content. We will use VRTK, a toolkit for Unity with solutions for scripting locomotion and interactions with objects such as grabbing. VRTK supports VR headset simulation which will aid debugging. We will build the project for use with the HTC Vive headset because of its hand controllers and processing power, but
 VRTK supports the SDKs for the Oculus Rift and Google Cardboard/Daydream as well. Both UNC-CH’s computer science and journalism schools have the HTC Vive that we may use for debugging. The game will be available for free in the Steam Store.
 Because our team has little to no experience developing with virtual reality, our plan is subject to change if a better solution presents itself. Other options we have are using the Unreal Engine, which doesn’t have as liberal licensing. We could utilize augmented reality, but that would most likely be too buggy and less immersive. We could build the project for use with a cheaper, more available headset such as the Google Cardboard, but then we don’t have hand controllers or as much processing power.
