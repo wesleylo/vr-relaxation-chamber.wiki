@@ -8,12 +8,13 @@ The target audience will be people who reside anywhere on the autism spectrum, p
 Her son is high-functioning while her daughter expresses herself at a six-year-old level. She explains that both of her children need a product like this because over- stimulation from their environments causes them extreme anxiety. She wishes something like our product had been available when her children were growing up because she would have used it when they became upset on a shopping trip or restaurant visit.
 
 ## Flow Diagram
+![use-case-scenario](https://github.com/wesleylo/VR-therapy-chamber/raw/master/img/1.png)
 The game will be playable offline from anywhere such as a user’s bedroom. The user will put on their headset, put on their headphones, and pick up their hand controls. The user will load SteamVR and select our game from their library.
-￼
+￼![welcome](https://github.com/wesleylo/VR-therapy-chamber/raw/master/img/2.png)
 ￼The game begins with a welcome screen that will have links to an about, achievements, and settings screen. A user may click on the enter button to start the game, or the game will automatically start after 10 seconds to allow for less load on the user. The about screen will describe the purpose of the game and how it is played. The achievement screen will list various preset achievements that the user has earned. In the settings screen, a user may enable/disable game objects or features if they are perhaps too stimulating. Also in the settings screen, a user may enable/disable achievements, the auto start feature, or saving of the game state.
-￼
+￼![scene1](https://github.com/wesleylo/VR-therapy-chamber/raw/master/img/3.png)
 Interact with various objects within the room, or venture outside. A user may teleport throughout the scene if there are space constraints in the physical world.
-￼
+￼![scene2](https://github.com/wesleylo/VR-therapy-chamber/raw/master/img/4.png)
 Pick up the rake and use it to manipulate sand, or pick up and move rocks. Play with an interactable cat that will meow or roll on the floor if pet. When constraints for an achievement are satisfied, a notification will pop up.
 
 ## ￼Technologies and Hardware
